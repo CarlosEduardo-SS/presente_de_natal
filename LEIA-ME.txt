@@ -1,0 +1,17 @@
+PRESENTE DE NATAL - COMO PERSONALIZAR
+
+1. FOTOS
+Coloque suas fotos na pasta img com estes nomes:
+foto1.jpg, foto2.jpg, foto3.jpg, foto4.jpg, foto5.jpg e foto6.jpg.
+Você pode usar de 5 a 10 fotos: para adicionar mais, duplique um bloco <figure class="photo-card"> no index.html e ajuste o nome do arquivo.
+
+2. MÚSICA
+Adicione um arquivo MP3 de uma música que você tenha direito de usar na pasta audio e nomeie como musica.mp3.
+O navegador do celular só permite começar a música depois que a pessoa tocar no botão.
+
+3. ABRIR
+Abra index.html no navegador para testar.
+Para enviar para ela por um link, publique a pasta em um serviço de hospedagem estática, como GitHub Pages ou Netlify. Não envie apenas o index.html: envie a pasta inteira.
+
+4. PERSONALIZAÇÃO
+Edite os textos diretamente no index.html. As cores e animações estão em css/style.css.
